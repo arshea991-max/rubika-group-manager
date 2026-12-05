@@ -1,21 +1,35 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta name="google-site-verification" content="GeowLHFNOayXxGpYauQTYOM8RGP5GIpsonLRT_DR-Ew" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>ربات مدیریت گروه روبیکا | Peamu Bot</title>
 
-<meta name="description" content="ربات مدیریت گروه روبیکا Peamu Bot؛ ابزاری برای مدیریت و کنترل گروه‌های روبیکا.">
-
-<meta name="keywords" content="ربات مدیریت گروه روبیکا, ربات ادمین روبیکا, ربات مدیریت روبیکا, ربات قوانین گروه">
+<meta name="description" content="Peamu Bot ربات مدیریت گروه روبیکا؛ ابزاری برای مدیریت قوانین، اعضا و آمار گروه. برای آشنایی با ربات و استفاده از آن وارد روبیکا شوید.">
 
 <meta name="robots" content="index, follow">
 
+<meta name="google-site-verification" content="GeowLHFNOayXxGpYauQTYOM8RGP5GIpsonLRT_DR-Ew" />
+
+<link rel="canonical" href="https://arshea991-max.github.io/rubika-group-manager/">
+
 <meta property="og:title" content="Peamu Bot | ربات مدیریت گروه روبیکا">
-<meta property="og:description" content="مدیریت حرفه‌ای گروه‌های روبیکا با Peamu Bot">
+<meta property="og:description" content="ربات مدیریت گروه روبیکا برای کمک به مدیریت قوانین، اعضا و آمار گروه.">
+<meta property="og:url" content="https://arshea991-max.github.io/rubika-group-manager/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"Peamu Bot",
+ "url":"https://arshea991-max.github.io/rubika-group-manager/",
+ "description":"معرفی ربات مدیریت گروه روبیکا Peamu Bot",
+ "inLanguage":"fa"
+}
+</script>
 
 <style>
 *{box-sizing:border-box}
@@ -23,73 +37,79 @@ body{
 margin:0;
 font-family:Tahoma,sans-serif;
 background:#090909;
-color:white;
-text-align:center;
+color:#fff;
+line-height:2;
 }
 header{
-padding:25px;
-border-bottom:1px solid #292929;
-color:#ff3434;
+padding:22px;
+text-align:center;
+color:#ff3838;
+font-size:24px;
 font-weight:bold;
-font-size:23px;
+border-bottom:1px solid #292929;
 }
 main{
-max-width:750px;
-margin:90px auto;
-padding:25px;
+max-width:850px;
+margin:auto;
+padding:35px 20px;
+}
+.hero{
+text-align:center;
+padding:55px 10px;
 }
 .badge{
 display:inline-block;
 background:#251010;
 color:#ff4545;
-padding:10px 20px;
+padding:8px 20px;
 border-radius:30px;
-font-size:13px;
 }
 h1{
-font-size:36px;
+font-size:35px;
 line-height:1.8;
 }
-h1 span{color:#ff3333}
-p{
-color:#aaa;
-line-height:2.5;
-font-size:16px;
-}
-.features{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:15px;
-margin:35px 0;
-}
-.card{
-background:#151515;
-border:1px solid #292929;
-border-radius:15px;
-padding:22px 10px;
-}
-.card strong{color:#ff4545}
+h1 span,h2 span{color:#ff3838}
+p{color:#bbb}
 .button{
 display:inline-block;
 background:#e52626;
 color:white;
-padding:17px 38px;
+padding:13px 32px;
 border-radius:12px;
 text-decoration:none;
 font-weight:bold;
-margin-top:20px;
-transition:.3s;
+margin:15px 0;
 }
-.button:hover{background:#ff4545;transform:scale(1.04)}
+.button:hover{background:#ff4545}
+section{
+background:#151515;
+border:1px solid #292929;
+border-radius:18px;
+padding:25px;
+margin:22px 0;
+}
+.features{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:14px;
+}
+.card{
+background:#101010;
+border:1px solid #292929;
+border-radius:13px;
+padding:18px;
+}
+.card strong{color:#ff4545}
+h2{font-size:23px}
+.faq h3{color:#ff5555;font-size:16px}
 footer{
+text-align:center;
 padding:30px;
-color:#666;
 border-top:1px solid #292929;
-font-size:13px;
+color:#777;
 }
-@media(max-width:500px){
+@media(max-width:550px){
 h1{font-size:27px}
-main{margin:55px auto}
 .features{grid-template-columns:1fr}
 }
 </style>
@@ -101,51 +121,96 @@ main{margin:55px auto}
 
 <main>
 
+<div class="hero">
+
 <div class="badge">ربات مدیریت گروه روبیکا</div>
 
 <h1>
-مدیریت حرفه‌ای گروه‌های
+ربات مدیریت گروه
 <span>روبیکا</span>
 </h1>
 
 <p>
-با Peamu Bot مدیریت گروه روبیکای خود را ساده‌تر کنید.
-ابزاری برای کمک به مدیریت گروه، تنظیم قوانین و کنترل فعالیت اعضا.
+با Peamu Bot مدیریت گروه‌های روبیکای خود را ساده‌تر کنید.
+با امکاناتی برای مدیریت قوانین، اعضا و مشاهده آمار گروه.
 </p>
-
-<div class="features">
-
-<div class="card">
-<strong>📋 قوانین گروه</strong>
-<p>مدیریت قوانین گروه</p>
-</div>
-
-<div class="card">
-<strong>👥 مدیریت اعضا</strong>
-<p>امکانات مدیریت اعضای گروه</p>
-</div>
-
-<div class="card">
-<strong>📊 آمار گروه</strong>
-<p>دسترسی به اطلاعات و آمار گروه</p>
-</div>
-
-<div class="card">
-<strong>⚙️ مدیریت آسان</strong>
-<p>ابزارهای کاربردی مدیریت گروه</p>
-</div>
-
-</div>
 
 <a class="button" href="https://rubika.ir/Peamuvdbot">
 ورود مستقیم به ربات در روبیکا
 </a>
 
+</div>
+
+<section>
+<h2>معرفی <span>Peamu Bot</span></h2>
+
+<p>
+Peamu Bot یک ربات مدیریت گروه روبیکا است که با هدف
+کمک به مدیران گروه‌ها طراحی شده است.
+این ربات ابزارهایی برای مدیریت گروه و دسترسی به امکانات
+مدیریتی در اختیار کاربران قرار می‌دهد.
+</p>
+</section>
+
+<section>
+<h2>امکانات ربات مدیریت گروه روبیکا</h2>
+
+<div class="features">
+
+<div class="card">
+<strong>📋 قوانین گروه</strong>
+<p>امکانات مربوط به قوانین و مدیریت آن‌ها.</p>
+</div>
+
+<div class="card">
+<strong>👥 مدیریت اعضا</strong>
+<p>ابزارهای مدیریتی مربوط به اعضای گروه.</p>
+</div>
+
+<div class="card">
+<strong>📊 آمار گروه</strong>
+<p>دسترسی به اطلاعات و آمار گروه.</p>
+</div>
+
+<div class="card">
+<strong>⚙️ مدیریت گروه</strong>
+<p>ابزارهای کاربردی برای مدیران گروه.</p>
+</div>
+
+</div>
+</section>
+
+<section class="faq">
+<h2>سؤالات متداول</h2>
+
+<h3>ربات مدیریت گروه روبیکا چیست؟</h3>
+<p>
+ربات مدیریت گروه ابزاری برای کمک به مدیران در اداره
+و مدیریت گروه‌های روبیکا است.
+</p>
+
+<h3>چگونه از Peamu Bot استفاده کنیم؟</h3>
+<p>
+برای ورود به ربات، روی دکمه ورود به روبیکا کلیک کنید.
+</p>
+
+<h3>آیدی ربات Peamu Bot چیست؟</h3>
+<p>
+آیدی ربات در روبیکا:
+@Peamuvdbot
+</p>
+
+<a class="button" href="https://rubika.ir/Peamuvdbot">
+ورود به Peamu Bot
+</a>
+
+</section>
+
 </main>
 
 <footer>
 PEAMU BOT © 2026
-<br><br>
+<br>
 ربات مدیریت گروه روبیکا
 </footer>
 
